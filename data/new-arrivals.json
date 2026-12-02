@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-01T01:17:56.191393+08:00",
+  "updatedAt": "2026-12-02T08:11:00.848031+08:00",
   "results": [
     {
       "code": "P000001019",
@@ -811,6 +811,24 @@
         {
           "store": "惠康",
           "price": 18.0
+        }
+      ],
+      "firstSeenAt": "2026-11-05",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000003882",
+      "brand": "Meadows",
+      "product": "高鈣低脂鮮牛奶飲品 1公升",
+      "category": "牛奶 / 牛奶飲品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 38.0
         }
       ],
       "firstSeenAt": "2026-11-05",
