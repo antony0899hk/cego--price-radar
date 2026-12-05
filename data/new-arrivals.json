@@ -1,7 +1,25 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-04T14:13:53.675283+08:00",
+  "updatedAt": "2026-12-05T22:37:57.960839+08:00",
   "results": [
+    {
+      "code": "P000004022",
+      "brand": "佳之選",
+      "product": "蝦片 90克",
+      "category": "小食",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 16.5
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000001019",
       "brand": "丹麥藍罐",
@@ -834,27 +852,9 @@
       "firstSeenAt": "2026-11-05",
       "label": "CEGO 首次發現",
       "officialNew": false
-    },
-    {
-      "code": "P000005081",
-      "brand": "嘉拿蘋果",
-      "product": "袋裝 1.8磅 (113291944)",
-      "category": "新鮮水果",
-      "stores": [
-        "惠康"
-      ],
-      "prices": [
-        {
-          "store": "惠康",
-          "price": 16.0
-        }
-      ],
-      "firstSeenAt": "2026-11-04",
-      "label": "CEGO 首次發現",
-      "officialNew": false
     }
   ],
   "newToday": 0,
-  "historySnapshots": 35,
+  "historySnapshots": 34,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
