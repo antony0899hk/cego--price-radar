@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "updatedAt": "2026-12-04T18:52:11.062861+08:00",
+  "updatedAt": "2026-12-05T11:13:30.370374+08:00",
   "results": [
     {
       "store": "惠康",
@@ -31,7 +31,8 @@
       "channel": "physical-promo",
       "url": "https://www.bestmart360.com/promo",
       "evidence": [
-        "Alipay x 優品360加碼優惠 \n               \n              \n           \n         \n                 \n           \n             領達廣場新店開幕！專屬優惠登場！ \n               \n             全新分店已進駐新界西貢安健路9號領達廣場1樓104號舖🛒即日起至12月4日，單一消費滿$120即減$10！",
+        "🎉彌敦中心新店開幕！專屬優惠登場！ \n               \n             全新分店登陸彌敦中心！新店限定產品優惠登場：買滿$120即減$10！ \n           \n         \n                 \n           \n             安信信用卡立減$25 \n               \n             用WeWa或EarnMORE卡，滿$180即減$25。日常慳錢好開心！",
+        "🎉彌敦中心新店開幕！專屬優惠登場！ \n               \n             全新分店登陸彌敦中心！新店限定產品優惠登場：買滿$120即減$10！ \n           \n         \n                 \n           \n             安信信用卡立減$25 \n               \n             用WeWa或EarnMORE卡，滿$180即減$25。日常慳錢好開心！ \n           \n         \n                 \n           \n             Alipay x 優品360加碼優惠",
         "【限時優惠升級賞📣】 \n               \n             而家買滿$100即送💵$15現金優惠券！ 買得愈多，送得愈多！🛍️ 優惠期有限，立即行動喇！ \n           \n         \n                 \n           \n             茶花超值家品好物 \n               \n             ✨煮婦恩物登場！即睇茶花廚房家品 \n           \n         \n                 \n           \n             購物現金券",
         "【逢星期二長者優惠日】公公婆婆只要出示長者咭，購買任何Familie，Pando或Kalbarri產品即享95折 \n           \n         \n                 \n           \n             成為Club 360° 會員享盡精彩優惠！ \n               \n             會員每週一雙倍積分 | 金卡會員每月1/11/21號滿$120即享95折優惠 \n           \n         \n                 \n           \n             立即加入!",
         "EN \n\n \n   \n   \n \n\n \n  // Language\n  $('.language_a').on('click', function(e) {\n    e.preventDefault();\n\n    $('#form-language2 input[name=\\'code\\']').attr('value', $(this).attr('href'));\n\n    $('#form-language2').submit();\n  });\n \n\n\n\n\n\n\n             下載APP -->\n                         下載APP"
