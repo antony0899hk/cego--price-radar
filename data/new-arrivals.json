@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-05T22:37:57.960839+08:00",
+  "updatedAt": "2026-12-06T22:37:41.049683+08:00",
   "results": [
     {
       "code": "P000004022",
@@ -814,42 +814,6 @@
         }
       ],
       "firstSeenAt": "2026-11-11",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000004361",
-      "brand": "Meadows",
-      "product": "澳洲白薯 1千克",
-      "category": "新鮮蔬菜",
-      "stores": [
-        "惠康"
-      ],
-      "prices": [
-        {
-          "store": "惠康",
-          "price": 18.0
-        }
-      ],
-      "firstSeenAt": "2026-11-05",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000003882",
-      "brand": "Meadows",
-      "product": "高鈣低脂鮮牛奶飲品 1公升",
-      "category": "牛奶 / 牛奶飲品",
-      "stores": [
-        "惠康"
-      ],
-      "prices": [
-        {
-          "store": "惠康",
-          "price": 38.0
-        }
-      ],
-      "firstSeenAt": "2026-11-05",
       "label": "CEGO 首次發現",
       "officialNew": false
     }
