@@ -1,7 +1,153 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-09T01:01:06.503302+08:00",
+  "updatedAt": "2026-12-10T03:16:48.596701+08:00",
   "results": [
+    {
+      "code": "P000005539",
+      "brand": "Godiva",
+      "product": "金裝朱古力禮盒 19顆裝 215克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 188.0
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005530",
+      "brand": "Baci Perugina",
+      "product": "原味榛子夾心朱古力12粒禮盒 150克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 129.0
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005529",
+      "brand": "明治",
+      "product": "雪吻香滑牛奶朱古力禮盒 200克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 79.9
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005528",
+      "brand": "明治",
+      "product": "杏仁朱古力禮盒 243克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 82.9
+        },
+        {
+          "store": "百佳",
+          "price": 82.9
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005527",
+      "brand": "明治",
+      "product": "麥加果仁朱古力禮盒 180克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 82.9
+        },
+        {
+          "store": "百佳",
+          "price": 82.9
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005526",
+      "brand": "Walkers",
+      "product": "雜錦牛油鬆餅 600克",
+      "category": "餅乾",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 188.0
+        },
+        {
+          "store": "百佳",
+          "price": 168.0
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005525",
+      "brand": "Walkers",
+      "product": "什錦牛油曲奇 600克",
+      "category": "餅乾",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 188.0
+        },
+        {
+          "store": "百佳",
+          "price": 168.0
+        }
+      ],
+      "firstSeenAt": "2026-12-10",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000004022",
       "brand": "佳之選",
@@ -818,7 +964,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 0,
+  "newToday": 7,
   "historySnapshots": 34,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
