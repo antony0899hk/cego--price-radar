@@ -1,7 +1,99 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-10T03:16:48.596701+08:00",
+  "updatedAt": "2026-12-11T05:12:34.187926+08:00",
   "results": [
+    {
+      "code": "P000005538",
+      "brand": "蜜思",
+      "product": "雜錦朱古力 675克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 132.0
+        },
+        {
+          "store": "百佳",
+          "price": 132.0
+        }
+      ],
+      "firstSeenAt": "2026-12-11",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005533",
+      "brand": "樂家",
+      "product": "樂家杏仁糖禮盒裝 140克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 53.5
+        },
+        {
+          "store": "百佳",
+          "price": 51.9
+        }
+      ],
+      "firstSeenAt": "2026-12-11",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005532",
+      "brand": "瑞士蓮",
+      "product": "牛奶軟心朱古力禮盒 18粒 225克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "百佳",
+        "萬寧"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 118.0
+        },
+        {
+          "store": "萬寧",
+          "price": 79.0
+        }
+      ],
+      "firstSeenAt": "2026-12-11",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005531",
+      "brand": "瑞士蓮",
+      "product": "精選軟心朱古力禮盒 18粒 225克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "百佳",
+        "萬寧"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 118.0
+        },
+        {
+          "store": "萬寧",
+          "price": 79.0
+        }
+      ],
+      "firstSeenAt": "2026-12-11",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005539",
       "brand": "Godiva",
@@ -16,7 +108,7 @@
           "price": 188.0
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -34,7 +126,7 @@
           "price": 129.0
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -52,7 +144,7 @@
           "price": 79.9
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -75,7 +167,7 @@
           "price": 82.9
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -98,7 +190,7 @@
           "price": 82.9
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -121,7 +213,7 @@
           "price": 168.0
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -144,7 +236,7 @@
           "price": 168.0
         }
       ],
-      "firstSeenAt": "2026-12-10",
+      "firstSeenAt": "2026-12-09",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -964,7 +1056,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 7,
+  "newToday": 4,
   "historySnapshots": 34,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
