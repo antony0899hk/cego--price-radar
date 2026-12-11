@@ -1,7 +1,48 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-11T05:12:34.187926+08:00",
+  "updatedAt": "2026-12-12T06:16:09.031894+08:00",
   "results": [
+    {
+      "code": "P000005535",
+      "brand": "樂家",
+      "product": "杏仁糖 198克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 85.0
+        }
+      ],
+      "firstSeenAt": "2026-12-12",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005534",
+      "brand": "樂家",
+      "product": "樂家杏仁糖禮盒裝 280克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 79.0
+        },
+        {
+          "store": "百佳",
+          "price": 79.0
+        }
+      ],
+      "firstSeenAt": "2026-12-12",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005538",
       "brand": "蜜思",
@@ -21,7 +62,7 @@
           "price": 132.0
         }
       ],
-      "firstSeenAt": "2026-12-11",
+      "firstSeenAt": "2026-12-10",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -44,7 +85,7 @@
           "price": 51.9
         }
       ],
-      "firstSeenAt": "2026-12-11",
+      "firstSeenAt": "2026-12-10",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -67,7 +108,7 @@
           "price": 79.0
         }
       ],
-      "firstSeenAt": "2026-12-11",
+      "firstSeenAt": "2026-12-10",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -90,7 +131,7 @@
           "price": 79.0
         }
       ],
-      "firstSeenAt": "2026-12-11",
+      "firstSeenAt": "2026-12-10",
       "label": "CEGO 首次發現",
       "officialNew": false
     },
@@ -1018,45 +1059,9 @@
       "firstSeenAt": "2026-11-12",
       "label": "CEGO 首次發現",
       "officialNew": false
-    },
-    {
-      "code": "P000004966",
-      "brand": "L'Oreal Paris",
-      "product": "金致臻顏花蜜奢養膠原眼霜 20毫升",
-      "category": "皮膚護理",
-      "stores": [
-        "萬寧"
-      ],
-      "prices": [
-        {
-          "store": "萬寧",
-          "price": 285.0
-        }
-      ],
-      "firstSeenAt": "2026-11-11",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000002338",
-      "brand": "百邦",
-      "product": "牛油曲奇 306克",
-      "category": "餅乾",
-      "stores": [
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "百佳",
-          "price": 69.9
-        }
-      ],
-      "firstSeenAt": "2026-11-11",
-      "label": "CEGO 首次發現",
-      "officialNew": false
     }
   ],
-  "newToday": 4,
+  "newToday": 2,
   "historySnapshots": 34,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
