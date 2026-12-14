@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-14T04:13:26.952509+08:00",
+  "updatedAt": "2026-12-15T07:10:00.333072+08:00",
   "results": [
     {
       "code": "P000005535",
@@ -282,6 +282,24 @@
       "officialNew": false
     },
     {
+      "code": "P000004361",
+      "brand": "Meadows",
+      "product": "澳洲白薯 1千克",
+      "category": "新鮮蔬菜",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 20.0
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
       "code": "P000004022",
       "brand": "佳之選",
       "product": "蝦片 90克",
@@ -296,47 +314,6 @@
         }
       ],
       "firstSeenAt": "2026-12-03",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000001019",
-      "brand": "丹麥藍罐",
-      "product": "牛油曲奇 454克",
-      "category": "餅乾",
-      "stores": [
-        "惠康"
-      ],
-      "prices": [
-        {
-          "store": "惠康",
-          "price": 104.5
-        }
-      ],
-      "firstSeenAt": "2026-11-14",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000001017",
-      "brand": "丹麥藍罐",
-      "product": "Choco Duo 朱古力曲奇 750克",
-      "category": "餅乾",
-      "stores": [
-        "惠康",
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "惠康",
-          "price": 113.5
-        },
-        {
-          "store": "百佳",
-          "price": 113.5
-        }
-      ],
-      "firstSeenAt": "2026-11-14",
       "label": "CEGO 首次發現",
       "officialNew": false
     }
