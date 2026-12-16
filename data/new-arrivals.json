@@ -1,7 +1,53 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-16T09:27:23.447084+08:00",
+  "updatedAt": "2026-12-17T00:14:44.326197+08:00",
   "results": [
+    {
+      "code": "P000005541",
+      "brand": "花街",
+      "product": "雜錦朱克力桶 550G",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 88.0
+        },
+        {
+          "store": "百佳",
+          "price": 88.0
+        }
+      ],
+      "firstSeenAt": "2026-12-17",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005540",
+      "brand": "百邦",
+      "product": "牛油曲奇罐裝 297G",
+      "category": "餅乾",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 69.9
+        },
+        {
+          "store": "百佳",
+          "price": 69.9
+        }
+      ],
+      "firstSeenAt": "2026-12-17",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005535",
       "brand": "樂家",
@@ -318,7 +364,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 0,
+  "newToday": 2,
   "historySnapshots": 34,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
