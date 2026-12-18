@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-17T19:51:20.327364+08:00",
+  "updatedAt": "2026-12-18T19:31:48.003312+08:00",
   "results": [
     {
       "code": "P000005359",
@@ -364,6 +364,24 @@
       "officialNew": false
     },
     {
+      "code": "P000002109",
+      "brand": "費列羅",
+      "product": "Rocher 金莎朱古力 T3 x 16 (48粒裝) 600克",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 189.8
+        }
+      ],
+      "firstSeenAt": "2026-12-04",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
       "code": "P000004361",
       "brand": "Meadows",
       "product": "澳洲白薯 1千克",
@@ -400,7 +418,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 2,
+  "newToday": 0,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
