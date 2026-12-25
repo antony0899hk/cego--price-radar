@@ -1,7 +1,58 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-24T20:43:11.620455+08:00",
+  "updatedAt": "2026-12-25T20:30:10.031264+08:00",
   "results": [
+    {
+      "code": "P000005543",
+      "brand": "蜜思",
+      "product": "雜錦朱古力袋裝 125GM",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 60.0
+        },
+        {
+          "store": "百佳",
+          "price": 34.0
+        }
+      ],
+      "firstSeenAt": "2026-12-25",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005542",
+      "brand": "樂家",
+      "product": "杏仁糖袋裝 113GM",
+      "category": "糖果 / 甜品",
+      "stores": [
+        "惠康",
+        "百佳",
+        "屈臣氏"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 29.9
+        },
+        {
+          "store": "百佳",
+          "price": 29.9
+        },
+        {
+          "store": "屈臣氏",
+          "price": 38.5
+        }
+      ],
+      "firstSeenAt": "2026-12-25",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005359",
       "brand": "夏迪",
@@ -472,7 +523,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 0,
+  "newToday": 2,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
