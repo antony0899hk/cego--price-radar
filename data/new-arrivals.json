@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-25T20:30:10.031264+08:00",
+  "updatedAt": "2026-12-26T19:52:01.951658+08:00",
   "results": [
     {
       "code": "P000005543",
@@ -523,7 +523,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 2,
+  "newToday": 0,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
