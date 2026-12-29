@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-28T22:43:13.635958+08:00",
+  "updatedAt": "2026-12-29T21:50:41.819033+08:00",
   "results": [
     {
       "code": "P000005543",
@@ -487,6 +487,78 @@
       "officialNew": false
     },
     {
+      "code": "P000004345",
+      "brand": "Meadows",
+      "product": "荷蘭有枝車厘茄 250 GM",
+      "category": "新鮮蔬菜",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 36.0
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000004098",
+      "brand": "佳之選",
+      "product": "薯片 - 香辣 (筒裝) 140克",
+      "category": "小食",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 15.9
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000004032",
+      "brand": "佳之選",
+      "product": "薯片- 洋蔥忌廉味 (筒裝) 140克",
+      "category": "小食",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 15.9
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000004031",
+      "brand": "佳之選",
+      "product": "薯片- 原味 (筒裝) 140克",
+      "category": "小食",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 15.9
+        }
+      ],
+      "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
       "code": "P000004022",
       "brand": "佳之選",
       "product": "蝦片 90克",
@@ -519,6 +591,78 @@
         }
       ],
       "firstSeenAt": "2026-12-03",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000004171",
+      "brand": "佳之選",
+      "product": "士多啤梨忌廉威化餅 200克",
+      "category": "餅乾",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 12.9
+        }
+      ],
+      "firstSeenAt": "2026-11-29",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000004170",
+      "brand": "佳之選",
+      "product": "檸檬味忌廉威化餅 200克",
+      "category": "餅乾",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 12.9
+        }
+      ],
+      "firstSeenAt": "2026-11-29",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000003980",
+      "brand": "佳之選",
+      "product": "朱古力忌廉威化餅 200克",
+      "category": "餅乾",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 12.9
+        }
+      ],
+      "firstSeenAt": "2026-11-29",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000003979",
+      "brand": "佳之選",
+      "product": "花生威化餅 200克",
+      "category": "餅乾",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 12.9
+        }
+      ],
+      "firstSeenAt": "2026-11-29",
       "label": "CEGO 首次發現",
       "officialNew": false
     }
