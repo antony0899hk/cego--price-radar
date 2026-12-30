@@ -1,7 +1,43 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-29T21:50:41.819033+08:00",
+  "updatedAt": "2026-12-30T21:02:53.464411+08:00",
   "results": [
+    {
+      "code": "P000005544",
+      "brand": "純一",
+      "product": "初榨橄欖油 1公升",
+      "category": "食用油 / 煮食油",
+      "stores": [
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "百佳",
+          "price": 138.0
+        }
+      ],
+      "firstSeenAt": "2026-12-30",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005065",
+      "brand": "吉列",
+      "product": "剃鬚膏(敏感肌適用) 333克",
+      "category": "男士護理",
+      "stores": [
+        "屈臣氏"
+      ],
+      "prices": [
+        {
+          "store": "屈臣氏",
+          "price": 49.9
+        }
+      ],
+      "firstSeenAt": "2026-12-30",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005543",
       "brand": "蜜思",
@@ -54,6 +90,42 @@
       "officialNew": false
     },
     {
+      "code": "P000003881",
+      "brand": "Meadows",
+      "product": "脫脂奶 (常溫) 1公升",
+      "category": "牛奶 / 牛奶飲品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 25.5
+        }
+      ],
+      "firstSeenAt": "2026-12-24",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005424",
+      "brand": "Bob's Red Mill",
+      "product": "有機快熟滾壓燕麥片 28安士 794克",
+      "category": "穀類早餐",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 99.0
+        }
+      ],
+      "firstSeenAt": "2026-12-17",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
       "code": "P000005359",
       "brand": "夏迪",
       "product": "VR 梅洛紅酒 750毫升",
@@ -65,6 +137,42 @@
         {
           "store": "惠康",
           "price": 75.0
+        }
+      ],
+      "firstSeenAt": "2026-12-17",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005139",
+      "brand": "陽光",
+      "product": "慳電膽 23W大螺絲頭白光 1個",
+      "category": "電器",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 38.0
+        }
+      ],
+      "firstSeenAt": "2026-12-17",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005098",
+      "brand": "Meadows",
+      "product": "100%椰青水 500毫升",
+      "category": "果汁類飲品",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 10.0
         }
       ],
       "firstSeenAt": "2026-12-17",
@@ -593,81 +701,9 @@
       "firstSeenAt": "2026-12-03",
       "label": "CEGO 首次發現",
       "officialNew": false
-    },
-    {
-      "code": "P000004171",
-      "brand": "佳之選",
-      "product": "士多啤梨忌廉威化餅 200克",
-      "category": "餅乾",
-      "stores": [
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "百佳",
-          "price": 12.9
-        }
-      ],
-      "firstSeenAt": "2026-11-29",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000004170",
-      "brand": "佳之選",
-      "product": "檸檬味忌廉威化餅 200克",
-      "category": "餅乾",
-      "stores": [
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "百佳",
-          "price": 12.9
-        }
-      ],
-      "firstSeenAt": "2026-11-29",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000003980",
-      "brand": "佳之選",
-      "product": "朱古力忌廉威化餅 200克",
-      "category": "餅乾",
-      "stores": [
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "百佳",
-          "price": 12.9
-        }
-      ],
-      "firstSeenAt": "2026-11-29",
-      "label": "CEGO 首次發現",
-      "officialNew": false
-    },
-    {
-      "code": "P000003979",
-      "brand": "佳之選",
-      "product": "花生威化餅 200克",
-      "category": "餅乾",
-      "stores": [
-        "百佳"
-      ],
-      "prices": [
-        {
-          "store": "百佳",
-          "price": 12.9
-        }
-      ],
-      "firstSeenAt": "2026-11-29",
-      "label": "CEGO 首次發現",
-      "officialNew": false
     }
   ],
-  "newToday": 0,
+  "newToday": 2,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
