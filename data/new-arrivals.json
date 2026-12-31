@@ -1,7 +1,30 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-30T21:02:53.464411+08:00",
+  "updatedAt": "2026-12-31T21:23:05.507800+08:00",
   "results": [
+    {
+      "code": "P000000371",
+      "brand": "維鮮牌",
+      "product": "牛油酥 125克",
+      "category": "餅乾",
+      "stores": [
+        "惠康",
+        "百佳"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 40.0
+        },
+        {
+          "store": "百佳",
+          "price": 27.0
+        }
+      ],
+      "firstSeenAt": "2026-12-31",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
     {
       "code": "P000005544",
       "brand": "純一",
@@ -237,6 +260,24 @@
         {
           "store": "百佳",
           "price": 69.9
+        }
+      ],
+      "firstSeenAt": "2026-12-16",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
+      "code": "P000005461",
+      "brand": "印尼急凍海捕花竹蝦",
+      "product": "3-5隻 300克",
+      "category": "急凍海產",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 105.0
         }
       ],
       "firstSeenAt": "2026-12-16",
@@ -523,6 +564,24 @@
       "officialNew": false
     },
     {
+      "code": "P000005451",
+      "brand": "韓國急凍生蠔",
+      "product": "包裝 300克 (807461)",
+      "category": "急凍海產",
+      "stores": [
+        "惠康"
+      ],
+      "prices": [
+        {
+          "store": "惠康",
+          "price": 42.0
+        }
+      ],
+      "firstSeenAt": "2026-12-09",
+      "label": "CEGO 首次發現",
+      "officialNew": false
+    },
+    {
       "code": "P000002109",
       "brand": "費列羅",
       "product": "Rocher 金莎朱古力 T3 x 16 (48粒裝) 600克",
@@ -703,7 +762,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 2,
+  "newToday": 1,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
