@@ -1,6 +1,6 @@
 {
   "version": "0.10.4",
-  "updatedAt": "2026-12-31T21:23:05.507800+08:00",
+  "updatedAt": "2027-01-01T21:53:10.889318+08:00",
   "results": [
     {
       "code": "P000000371",
@@ -762,7 +762,7 @@
       "officialNew": false
     }
   ],
-  "newToday": 1,
+  "newToday": 0,
   "historySnapshots": 35,
   "note": "CEGO first-seen compares daily Consumer Council product codes. It is not a manufacturer launch date."
 }
